@@ -1,0 +1,137 @@
+
+### 1. Create Server 
+POST http://localhost:8086/ws
+Content-Type: text/xml
+
+<?xml version="1.0" encoding="UTF-8"?>
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+                  xmlns:soap="http://monotoring.sys/soap">
+    <soapenv:Header/>
+    <soapenv:Body>
+        <soap:CreateServeurRequest>
+            <soap:name>Serveur Web 01</soap:name>
+            <soap:ipAddress>192.168.1.100</soap:ipAddress>
+        </soap:CreateServeurRequest>
+    </soapenv:Body>
+</soapenv:Envelope>
+
+### 2. Create Auter serveur
+POST http://localhost:8086/ws
+Content-Type: text/xml
+
+<?xml version="1.0" encoding="UTF-8"?>
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+                  xmlns:soap="http://monotoring.sys/soap">
+    <soapenv:Header/>
+    <soapenv:Body>
+        <soap:CreateServeurRequest>
+            <soap:name>Serveur Base de Données</soap:name>
+            <soap:ipAddress>192.168.1.101</soap:ipAddress>
+        </soap:CreateServeurRequest>
+    </soapenv:Body>
+</soapenv:Envelope>
+
+### 3. Get All Servers 
+POST http://localhost:8086/ws
+Content-Type: text/xml
+
+<?xml version="1.0" encoding="UTF-8"?>
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+                  xmlns:soap="http://monotoring.sys/soap">
+    <soapenv:Header/>
+    <soapenv:Body>
+        <soap:GetAllServeursRequest/>
+    </soapenv:Body>
+</soapenv:Envelope>
+
+### 4. Rename Server 
+POST http://localhost:8086/ws
+Content-Type: text/xml
+
+<?xml version="1.0" encoding="UTF-8"?>
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+                  xmlns:soap="http://monotoring.sys/soap">
+    <soapenv:Header/>
+    <soapenv:Body>
+        <soap:RenameServeurRequest>
+            <soap:id>1</soap:id>
+            <soap:newName>Serveur Web Production</soap:newName>
+        </soap:RenameServeurRequest>
+    </soapenv:Body>
+</soapenv:Envelope>
+
+### 5. Get Server Status 
+POST http://localhost:8086/ws
+Content-Type: text/xml
+
+<?xml version="1.0" encoding="UTF-8"?>
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+                  xmlns:soap="http://monotoring.sys/soap">
+    <soapenv:Header/>
+    <soapenv:Body>
+        <soap:GetStatusRequest>
+            <soap:id>1</soap:id>
+        </soap:GetStatusRequest>
+    </soapenv:Body>
+</soapenv:Envelope>
+
+### 6. Start Server
+POST http://localhost:8086/ws
+Content-Type: text/xml
+
+<?xml version="1.0" encoding="UTF-8"?>
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+                  xmlns:soap="http://monotoring.sys/soap">
+    <soapenv:Header/>
+    <soapenv:Body>
+        <soap:StartServeurRequest>
+            <soap:id>1</soap:id>
+        </soap:StartServeurRequest>
+    </soapenv:Body>
+</soapenv:Envelope>
+
+### 7. Stop Server 
+POST http://localhost:8086/ws
+Content-Type: text/xml
+
+<?xml version="1.0" encoding="UTF-8"?>
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+                  xmlns:soap="http://monotoring.sys/soap">
+    <soapenv:Header/>
+    <soapenv:Body>
+        <soap:StopServeurRequest>
+            <soap:id>1</soap:id>
+        </soap:StopServeurRequest>
+    </soapenv:Body>
+</soapenv:Envelope>
+
+### 8. Delete Server - Running 
+POST http://localhost:8086/ws
+Content-Type: text/xml
+
+<?xml version="1.0" encoding="UTF-8"?>
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+                  xmlns:soap="http://monotoring.sys/soap">
+    <soapenv:Header/>
+    <soapenv:Body>
+        <soap:DeleteServeurRequest>
+            <soap:id>3</soap:id>
+        </soap:DeleteServeurRequest>
+    </soapenv:Body>
+</soapenv:Envelope>
+
+### 9. Delete Server - Stopped 
+POST http://localhost:8086/ws
+Content-Type: text/xml
+
+<?xml version="1.0" encoding="UTF-8"?>
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+                  xmlns:soap="http://monotoring.sys/soap">
+    <soapenv:Header/>
+    <soapenv:Body>
+        <soap:DeleteServeurRequest>
+            <soap:id>2</soap:id>
+        </soap:DeleteServeurRequest>
+    </soapenv:Body>
+</soapenv:Envelope>
+

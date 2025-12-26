@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<bindings version="3.0" xmlns="https://jakarta.ee/xml/ns/jaxb">
+  <!--
+
+Ce fichier a été généré par Eclipse Implementation of JAXB, v3.0.0 
+Voir https://eclipse-ee4j.github.io/jaxb-ri 
+Toute modification apportée à ce fichier sera perdue lors de la recompilation du schéma source. 
+Généré le : 2025.11.21 à 12:31:56 PM GMT 
+
+  -->
+  <bindings scd="x-schema::tns" xmlns:tns="http://monotoring.sys/soap">
+    <schemaBindings map="false">
+      <package name="sys.monotoring.monotoring_system.soap.generated"/>
+    </schemaBindings>
+    <bindings scd="tns:CreateServeurRequest">
+      <class ref="sys.monotoring.monotoring_system.soap.generated.CreateServeurRequest"/>
+    </bindings>
+    <bindings scd="tns:CreateServeurResponse">
+      <class ref="sys.monotoring.monotoring_system.soap.generated.CreateServeurResponse"/>
+    </bindings>
+    <bindings scd="~tns:Serveur">
+      <class ref="sys.monotoring.monotoring_system.soap.generated.Serveur"/>
+    </bindings>
+    <bindings scd="tns:GetAllServeursRequest">
+      <class ref="sys.monotoring.monotoring_system.soap.generated.GetAllServeursRequest"/>
+    </bindings>
+    <bindings scd="tns:GetAllServeursResponse">
+      <class ref="sys.monotoring.monotoring_system.soap.generated.GetAllServeursResponse"/>
+    </bindings>
+    <bindings scd="tns:RenameServeurRequest">
+      <class ref="sys.monotoring.monotoring_system.soap.generated.RenameServeurRequest"/>
+    </bindings>
+    <bindings scd="tns:RenameServeurResponse">
+      <class ref="sys.monotoring.monotoring_system.soap.generated.RenameServeurResponse"/>
+    </bindings>
+    <bindings scd="tns:GetStatusRequest">
+      <class ref="sys.monotoring.monotoring_system.soap.generated.GetStatusRequest"/>
+    </bindings>
+    <bindings scd="tns:GetStatusResponse">
+      <class ref="sys.monotoring.monotoring_system.soap.generated.GetStatusResponse"/>
+    </bindings>
+    <bindings scd="tns:StartServeurRequest">
+      <class ref="sys.monotoring.monotoring_system.soap.generated.StartServeurRequest"/>
+    </bindings>
+    <bindings scd="tns:StartServeurResponse">
+      <class ref="sys.monotoring.monotoring_system.soap.generated.StartServeurResponse"/>
+    </bindings>
+    <bindings scd="tns:StopServeurRequest">
+      <class ref="sys.monotoring.monotoring_system.soap.generated.StopServeurRequest"/>
+    </bindings>
+    <bindings scd="tns:StopServeurResponse">
+      <class ref="sys.monotoring.monotoring_system.soap.generated.StopServeurResponse"/>
+    </bindings>
+    <bindings scd="tns:DeleteServeurRequest">
+      <class ref="sys.monotoring.monotoring_system.soap.generated.DeleteServeurRequest"/>
+    </bindings>
+    <bindings scd="tns:DeleteServeurResponse">
+      <class ref="sys.monotoring.monotoring_system.soap.generated.DeleteServeurResponse"/>
+    </bindings>
+  </bindings>
+</bindings>
+

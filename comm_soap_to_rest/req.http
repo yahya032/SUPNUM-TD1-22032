@@ -1,0 +1,20 @@
+GET http://localhost:8087/servers
+
+
+#### 5. Get Server Status
+GET http://localhost:8087/servers/1/status
+
+#### 6. Start Server
+POST http://localhost:8087/servers/1/start
+
+#### 7. Stop Server
+POST http://localhost:8087/servers/1/stop
+
+#### 8. Delete Server - Running
+DELETE http://localhost:8087/servers/3
+
+#### 9. Delete Server - Stopped
+DELETE http://localhost:8087/servers/2
+
+#### 10. Get Server Status 
+POST http://localhost:8086/ws   
